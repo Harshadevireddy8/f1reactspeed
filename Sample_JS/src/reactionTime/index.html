@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Reaction Time Test</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+    <h1>Reaction Time Test</h1>
+
+    <div id="target" tabindex="0">
+        <div id="message">Click or press <strong>Space</strong> to start</div>
+    </div>
+
+    <div class="controls">
+        <button id="startBtn">Start</button>
+        <button id="resetBtn" class="secondary">Reset</button>
+    </div>
+
+    <div class="results">
+        <div>Last time: <span id="last">—</span> ms</div>
+        <div>Average (last 5): <span id="avg">—</span> ms</div>
+        <div class="times" id="timesList"></div>
+    </div>
+
+    <footer>When the box turns green, press/click as fast as you can. If you click too early it will count as a false start.</footer>
+</div>
+
+<!--JS Tag-->
+<script src="index.js"></script>
+</body>
+</html>
